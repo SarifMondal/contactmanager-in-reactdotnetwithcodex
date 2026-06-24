@@ -1,0 +1,19 @@
+@ContactManager.Api_HostAddress = http://localhost:5226
+
+GET {{ContactManager.Api_HostAddress}}/api/contacts
+Accept: application/json
+
+###
+
+POST {{ContactManager.Api_HostAddress}}/api/contacts
+Content-Type: application/json
+
+{
+  "name": "Ananya Rao",
+  "phone": "+91 98765 43210",
+  "email": "ananya.rao@example.com",
+  "company": "Nova Labs",
+  "isFavourite": true
+}
+
+###
